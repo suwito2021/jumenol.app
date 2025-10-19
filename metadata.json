@@ -1,0 +1,7 @@
+{
+  "name": "Teacher's Agenda & Attendance App",
+  "description": "An all-in-one application for teachers to manage their teaching journal, track their own attendance with selfie and location verification, and record student attendance for each class.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
